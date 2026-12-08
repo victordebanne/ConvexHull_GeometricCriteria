@@ -1,1 +1,1 @@
-![image](ConvexGeometric.pdf)
+![image](ConvexGeometric.png)
